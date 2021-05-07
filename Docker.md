@@ -124,8 +124,9 @@ produzido através de um processo chamado build.
 
     > **sudo docker container run -p 8081:80 nginx**
     
+     
      O comando criar um container com servidor nginx mapeando a porta interna(80) do servidor 
-para ser acessado externamente através da porta (8081).
+     para ser acessado externamente através da porta (8081).
 
 ### Mapear volumes(Diretorios)
 
