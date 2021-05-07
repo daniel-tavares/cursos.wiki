@@ -122,7 +122,7 @@ produzido através de um processo chamado build.
    
 ### Mapear portas dos containers
 
-    > **sudo docker container run -p 8081:80 nginx**
+   > **sudo docker container run -p 8081:80 nginx**
     
      
      O comando criar um container com servidor nginx mapeando a porta interna(80) do servidor 
